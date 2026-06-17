@@ -17,7 +17,7 @@ public class WebpageTest {
 // Open the web page (GitHub Pages URL or local file URL)
 //driver.get("https://thejan.github.io/DevOpsLabExperiments/");
 // OR if using local file:
-        driver.get("file:///C:/Users/thejan/Desktop/Adv%20Java/DevOps_Lab/DevOpsExp2/src/main/resources/index.html");
+        driver.get("file:///C:/Users/thejan/Desktop/Adv%20Java/DevOps_Lab/DevOpsExp2/src/main/resources/ index.html");
     }
     @Test
     public void titleValidationTest() {
